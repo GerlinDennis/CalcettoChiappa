@@ -20,6 +20,7 @@
     {"tipo":"giocatore","id":"simonetti","nome":"Simonetti","rating":88},
     {"tipo":"giocatore","id":"scottie","nome":"Scottie","rating":87},
     {"tipo":"giocatore","id":"seba","nome":"Seba","rating":83},
+    {"tipo":"giocatore","id":"noe","nome":"Noe","rating":88},
     {"tipo":"giocatore","id":"silvio","nome":"Silvio","rating":85},
     {"tipo":"giocatore","id":"marco","nome":"Marco","rating":82},
     {"tipo":"partita","squadraA":["bobo","chinne","dose","fabiob","cicu"],"squadraB":["gabri","marco","peeta","leocicu","checco"],"golA":11,"golB":10,"data":"2026-10-14"},
@@ -30,5 +31,6 @@
     {"tipo":"partita","squadraA":["dennis","peeta","dose","scottie","checco"],"squadraB":["bobo","pasti","silvio","simonetti","achille"],"golA":10,"golB":11,"data":"2026-11-11"},
     {"tipo":"rating","id":"scottie","rating":87},
     {"tipo":"partita","squadraA":["dennis","simonetti","scottie","silvio","peeta"],"squadraB":["bobo","checco","leoruzza","pasti","fabiob"],"golA":14,"golB":13,"data":"2026-11-18"}
+    {"tipo":"partita","squadraA":["bobo","achille","peeta","seba","checco"],"squadraB":["scottie","nico","leoruzza","pasti","noe"],"golA":11,"golB":10,"data":"2026-12-02"}
   ]
 }
