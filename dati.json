@@ -31,6 +31,8 @@
     {"tipo":"partita","squadraA":["dennis","peeta","dose","scottie","checco"],"squadraB":["bobo","pasti","silvio","simonetti","achille"],"golA":10,"golB":11,"data":"2026-11-11"},
     {"tipo":"rating","id":"scottie","rating":87},
     {"tipo":"partita","squadraA":["dennis","simonetti","scottie","silvio","peeta"],"squadraB":["bobo","checco","leoruzza","pasti","fabiob"],"golA":14,"golB":13,"data":"2026-11-18"},
-    {"tipo":"partita","squadraA":["bobo","achille","peeta","seba","checco"],"squadraB":["scottie","nico","leoruzza","pasti","noe"],"golA":11,"golB":10,"data":"2026-12-02"}
+    {"tipo":"partita","squadraA":["bobo","achille","peeta","seba","checco"],"squadraB":["scottie","nico","leoruzza","pasti","noe"],"golA":11,"golB":10,"data":"2026-12-02"},
+    {"tipo":"partita","squadraA":["bobo","achille","pasti","noe","checco"],"squadraB":["scottie","dennis","leoruzza","drini","silvio"],"golA":9,"golB":8,"data":"2026-12-07"},
+    {"tipo":"rating","id":"scottie","rating":85}
   ]
 }
